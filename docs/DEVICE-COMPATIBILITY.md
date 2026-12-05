@@ -45,3 +45,10 @@ The initial Samsung proof of concept targets:
 5. Manual launch and reliable disconnect/reconnect.
 
 The following remain later milestones: fully managed kiosk deployment, native Android/iOS apps, USB-only transport, separate extended desktop, multiple simultaneous phone clients, and remote wake/power control.
+
+
+## Browser-version caveat
+
+The noVNC project currently documents Chrome 89 and Safari 15 among the minimum browser versions it is aware of. This means "all old phones" cannot be promised without inspection: an older phone may no longer support a sufficiently recent browser or operating-system update. Phase 1 must record the Samsung browser/OS version, and each iPhone must be checked separately. If a device is below the supported browser baseline, treat it as a compatibility investigation rather than assuming the standard client will work.
+
+Reference: [noVNC upstream browser requirements](https://github.com/novnc/noVNC).
