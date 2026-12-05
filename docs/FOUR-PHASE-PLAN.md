@@ -174,3 +174,13 @@ After the Samsung path is demonstrated, repeat the same four-phase structure for
 - **Apple Phase 4:** connect to the same Pi host and validate screen/touch behavior in Safari.
 
 The same network/browser architecture should make Lightning versus USB-C largely irrelevant to the first version. This is a design target, not a claim that every iPhone/browser version has already passed testing.
+
+
+## Official setup references
+
+- [Android Debug Bridge](https://developer.android.com/tools/adb)
+- [Android: run apps on a hardware device](https://developer.android.com/studio/run/device)
+- [Samsung: enable Developer Options](https://www.samsung.com/us/support/answer/ANS10003430/)
+- [Samsung: factory reset a Galaxy phone or tablet](https://www.samsung.com/us/support/answer/ANS10002030/)
+- [Apple: erase iPhone](https://support.apple.com/guide/iphone/erase-iphone/iph7a2a9399b/ios)
+- [noVNC: browser support and touch gestures](https://github.com/novnc/noVNC)
