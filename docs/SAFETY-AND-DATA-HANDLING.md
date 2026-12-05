@@ -80,3 +80,10 @@ The prepared phone must remain recoverable:
 - The phone can reconnect after Wi-Fi interruption.
 - No bootloader or firmware modification is required for the first proof of concept.
 - The owner retains the ability to factory-reset through the official vendor process if needed.
+
+
+## Official vendor references
+
+- [Samsung: factory reset a Galaxy phone or tablet](https://www.samsung.com/us/support/answer/ANS10002030/) — backup, reset flow, account requirements, and Google Factory Reset Protection.
+- [Apple: erase iPhone](https://support.apple.com/guide/iphone/erase-iphone/iph7a2a9399b/ios) — backup, Erase All Content and Settings, account authentication, and eSIM choice.
+- [Android Debug Bridge](https://developer.android.com/tools/adb) — USB debugging authorization.
