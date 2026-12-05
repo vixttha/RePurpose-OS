@@ -124,3 +124,12 @@ The first Samsung-to-Pi proof of concept is successful when:
 7. The phone remains usable as a recoverable Android device outside the client session.
 
 Apple compatibility should be tested separately in Safari on an iPhone. The same browser-first architecture is intended to support it, but device/browser-specific behavior must be verified rather than assumed.
+
+
+## 8. Reference sources
+
+- [noVNC upstream project and browser requirements](https://github.com/novnc/noVNC) — mobile browser support, touch gestures, VNC/WebSocket requirements, and currently documented browser minimums.
+- [Android Debug Bridge](https://developer.android.com/tools/adb) — Android's official device-debugging connection and authorization model.
+- [Samsung Galaxy USB connection options](https://www.samsung.com/us/support/answer/ANS10002546/) — USB file transfer and USB tethering options; availability varies by model/software.
+- [Samsung Developer Options](https://www.samsung.com/us/support/answer/ANS10003430/) — how to enable Android Developer Options on Galaxy devices.
+- [Android Lock Task Mode](https://developer.android.com/work/dpc/dedicated-devices/lock-task-mode) — Android's managed kiosk-style mode and its device-policy requirements.
