@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000006",
+  "title": "Multi-device coordination and extended displays",
+  "summary": "Research multiple authorized devices, distinct sessions or shared controls, capability selection, resource coordination and separate virtual displays. Retain the difference between multiple mirrored clients and a genuinely extended desktop. Product owns its regression tests; external labs may optionally provide physical evidence.",
+  "kind": "research",
+  "origin": {
+    "created_by": "joint",
+    "source": "RePurpose OS owner-directed concept expansion and historical Sam-to-Pi foundation; consolidated December 2026. Proposed technical routes require verification."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "device-coordination",
+    "multi-device",
+    "extended-display"
+  ],
+  "benefits": [
+    "Combine resources where compatible"
+  ],
+  "risks": [
+    "Session isolation, conflicts, bandwidth and host display support"
+  ],
+  "related_ideas": [
+    "IDEA-000001"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Multi-phone and extended-display modes remain later research",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "docs/ARCHITECTURE.md"
+    }
+  ]
+}

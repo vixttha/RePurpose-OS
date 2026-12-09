@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000001",
+  "title": "Device inspection and compatibility assessment",
+  "summary": "Identify supported capabilities and select appropriate client and transport per device.",
+  "kind": "workflow",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Inspect with authorized platform-appropriate read-only methods.",
+    "Record OS, browser, display/input and connection capability without unique identifiers.",
+    "Identify unsupported modes and unresolved compatibility instead of assuming support."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Historical design only; compatibility is not yet established.",
+      "source_sha": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "source_path": "docs/DEVICE-COMPATIBILITY.md",
+      "receipt": "https://github.com/vixttha/RePurpose-OS/blob/4b27283abf355f1b46f9186d003d86fe458934ae/docs/DEVICE-COMPATIBILITY.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

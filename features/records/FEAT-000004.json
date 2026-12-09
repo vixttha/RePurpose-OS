@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000004",
+  "title": "Safe client preparation and recovery",
+  "summary": "Prepare a device as a recoverable client while preserving native OS and owner authority.",
+  "kind": "workflow",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000007",
+    "IDEA-000003"
+  ],
+  "acceptance_criteria": [
+    "Record readiness and compatibility before any change.",
+    "For optional destructive cleaning, require separate owner authorization and backup/account checks; use supported vendor methods.",
+    "Verify client exit, normal device operation and reconnect; never bypass security protections."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Historical preparation and connection gates.",
+      "source_sha": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "source_path": "docs/FOUR-PHASE-PLAN.md",
+      "receipt": "https://github.com/vixttha/RePurpose-OS/blob/4b27283abf355f1b46f9186d003d86fe458934ae/docs/FOUR-PHASE-PLAN.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

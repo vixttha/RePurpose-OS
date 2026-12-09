@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000003",
+  "title": "Phone touchpad mode and mode switching",
+  "summary": "Use a compatible phone as a touchpad without continuous desktop streaming; switch between supported modes.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate movement, click and supported scrolling independently of screen streaming.",
+    "Provide visible selection and exit for each supported mode.",
+    "Document input limitations and reconnect behavior."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Original touchpad and screen mode designs.",
+      "source_sha": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "source_path": "docs/ARCHITECTURE.md",
+      "receipt": "https://github.com/vixttha/RePurpose-OS/blob/4b27283abf355f1b46f9186d003d86fe458934ae/docs/ARCHITECTURE.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000002",
+  "title": "Sam-to-Pi historical foundation and first modes",
+  "summary": "Sam-to-Pi is the earlier identity of RePurpose OS, not a separate product or dependency. Preserve its original four-phase plan and switchable screen and touchpad modes. First target is a supported Samsung connected to a Pi; initial browser-based local network/noVNC route is a candidate, not a commitment. Preserve separate extended display research and multi-phone mode without asserting delivery.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "RePurpose OS owner-directed concept expansion and historical Sam-to-Pi foundation; consolidated December 2026. Proposed technical routes require verification."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "repurposing",
+    "historical-continuity",
+    "display",
+    "input"
+  ],
+  "benefits": [
+    "Start with a tractable demonstration and preserve product continuity"
+  ],
+  "risks": [
+    "Mirroring is not extended display; legacy browsers and host display stacks may be incompatible"
+  ],
+  "related_ideas": [
+    "IDEA-000001"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Historical origin and modes",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "README.md"
+    },
+    {
+      "relation": "derived_from",
+      "claim": "Original transport and mode distinctions",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "docs/ARCHITECTURE.md"
+    }
+  ]
+}

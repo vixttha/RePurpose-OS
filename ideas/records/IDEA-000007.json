@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000007",
+  "title": "Safe device preparation and reversible operation",
+  "summary": "Preserve the original sequence: read-only inspection, owner-approved cleaning if needed, dedicated client preparation, then verified connection. Keep native device OS; allow recovery to ordinary use. Require owner-approved destructive steps, backups and legitimate account access; never bypass passcodes, FRP or Activation Lock. Sanitize evidence and avoid exposing remote services.",
+  "kind": "process",
+  "origin": {
+    "created_by": "joint",
+    "source": "RePurpose OS owner-directed concept expansion and historical Sam-to-Pi foundation; consolidated December 2026. Proposed technical routes require verification."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "device-intelligence",
+    "device-repurposing",
+    "safety",
+    "privacy"
+  ],
+  "benefits": [
+    "Reuse devices without unnecessary data loss or irreversible modification"
+  ],
+  "risks": [
+    "Account locks, destructive reset, insecure services and private data disclosure"
+  ],
+  "related_ideas": [
+    "IDEA-000001"
+  ],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Original four-phase workflow",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "docs/FOUR-PHASE-PLAN.md"
+    },
+    {
+      "relation": "derived_from",
+      "claim": "Owner control, privacy and recovery boundaries",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "docs/SAFETY-AND-DATA-HANDLING.md"
+    }
+  ]
+}

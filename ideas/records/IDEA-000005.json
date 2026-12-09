@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000005",
+  "title": "Reusable device resources beyond display and input",
+  "summary": "Research supported camera, microphone, speaker, storage, networking and sensor access and CPU/GPU workload sharing. Investigate supported charging and power-sharing only within safe manufacturer and electrical limits. Each resource should be independently selectable, permission-controlled and verified per device; unrestricted access is not a promised capability.",
+  "kind": "research",
+  "origin": {
+    "created_by": "joint",
+    "source": "RePurpose OS owner-directed concept expansion and historical Sam-to-Pi foundation; consolidated December 2026. Proposed technical routes require verification."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "device-repurposing",
+    "resource-sharing",
+    "power",
+    "modularity"
+  ],
+  "benefits": [
+    "Reuse existing hardware for new applications"
+  ],
+  "risks": [
+    "Privacy, platform permissions, battery safety, bandwidth and performance limits; no raw battery wiring"
+  ],
+  "related_ideas": [
+    "IDEA-000001"
+  ],
+  "evidence": []
+}

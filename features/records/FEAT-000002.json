@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000002",
+  "title": "Phone screen mode",
+  "summary": "Display an authorized host desktop on a compatible phone and return touch input.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate desktop rendering, scaling and orientation on a supported phone.",
+    "Map touch gestures to pointer and clicks; verify supported scrolling and keyboard input.",
+    "Require authenticated local connection and verify disconnect/reconnect without publicly exposing the service."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Original screen mode proposal, not implementation evidence.",
+      "source_sha": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "source_path": "docs/ARCHITECTURE.md",
+      "receipt": "https://github.com/vixttha/RePurpose-OS/blob/4b27283abf355f1b46f9186d003d86fe458934ae/docs/ARCHITECTURE.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}
