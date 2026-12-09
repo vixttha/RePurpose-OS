@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000007",
+  "title": "Reversible Dock Lifecycle",
+  "summary": "Detect connection without granting access; establish a temporary authorized session and restore ordinary phone operation on exit. Non-destructive display and touch are the initial candidate scope.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000004",
+    "IDEA-000007",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "AC01 — Native operating system remains intact.",
+    "AC02 — Docking requires no factory reset, root or jailbreak.",
+    "AC03 — Calls, messages and ordinary phone controls remain available; test interruption and user control on each supported OS.",
+    "AC04 — User can immediately terminate the session.",
+    "AC15 — Unplugging terminates the docking session.",
+    "AC20 — Normal phone functionality is verified after disconnection."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

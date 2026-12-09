@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000006",
   "title": "Multi-device coordination and extended displays",
-  "summary": "Research multiple authorized devices, distinct sessions or shared controls, capability selection, resource coordination and separate virtual displays. Retain the difference between multiple mirrored clients and a genuinely extended desktop. Product owns its regression tests; external labs may optionally provide physical evidence.",
+  "summary": "Research multiple authorized devices, distinct sessions or shared controls, capability selection, resource coordination and separate virtual displays. Retain the difference between multiple mirrored clients and a genuinely extended desktop. Product owns its regression tests; external labs may optionally provide physical evidence. Every dock session isolates permissions and resources per device; losing one session must not confer access through another.",
   "kind": "research",
   "origin": {
     "created_by": "joint",
@@ -27,7 +27,8 @@
     "Session isolation, conflicts, bandwidth and host display support"
   ],
   "related_ideas": [
-    "IDEA-000001"
+    "IDEA-000001",
+    "IDEA-000008"
   ],
   "evidence": [
     {

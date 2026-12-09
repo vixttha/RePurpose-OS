@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000009",
+  "title": "Electrical Compatibility and Protection",
+  "summary": "Qualify supported device, cable, data and power arrangements before physical docking. Power sharing is disabled pending separate qualification. UNO Q-specific work is deferred; Raspberry Pi is a candidate, not a qualified host.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000005",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "AC10 — USB power and data roles are verified before connecting a proposed arrangement.",
+    "AC11 — Cable, voltage and current compatibility are established using supported manufacturer configurations; no direct battery wiring, improvised voltage injection or unverified backfeed paths.",
+    "AC12 — Low battery and overheating trigger appropriate protective behavior using supported telemetry; stop if required safety information is unavailable.",
+    "AC13 — Unqualified power sharing remains disabled."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

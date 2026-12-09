@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000008",
+  "title": "Capability Permission Controller",
+  "summary": "Deny access by default; authorize individual capabilities for one session, respect OS permissions and support independent revocation. No unrestricted takeover or background sensitive access.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000005",
+    "IDEA-000007",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "AC05 — Unrecognized accessories receive no access.",
+    "AC06 — Capabilities are denied until authorized.",
+    "AC07 — Each capability can be independently revoked.",
+    "AC08 — Personal data remains outside unauthorized access.",
+    "AC09 — Sensitive operations provide visible indicators; stop if the required platform indicators or permissions are unavailable."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

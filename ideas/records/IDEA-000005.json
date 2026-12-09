@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000005",
   "title": "Reusable device resources beyond display and input",
-  "summary": "Research supported camera, microphone, speaker, storage, networking and sensor access and CPU/GPU workload sharing. Investigate supported charging and power-sharing only within safe manufacturer and electrical limits. Each resource should be independently selectable, permission-controlled and verified per device; unrestricted access is not a promised capability.",
+  "summary": "Research supported camera, microphone, speaker, storage, networking and sensor access and CPU/GPU workload sharing. Investigate supported charging and power-sharing only within safe manufacturer and electrical limits. Each resource should be independently selectable, permission-controlled and verified per device; unrestricted access is not a promised capability. Dock Mode exposes independently authorized, revocable capabilities only through supported platform APIs. Sensitive resources remain denied by default, with visible indicators and no broad personal-data access. Power sharing remains disabled pending separate qualification.",
   "kind": "research",
   "origin": {
     "created_by": "joint",
@@ -28,7 +28,8 @@
     "Privacy, platform permissions, battery safety, bandwidth and performance limits; no raw battery wiring"
   ],
   "related_ideas": [
-    "IDEA-000001"
+    "IDEA-000001",
+    "IDEA-000008"
   ],
   "evidence": []
 }

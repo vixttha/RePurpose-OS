@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000004",
   "title": "Modular wired and wireless connection architecture",
-  "summary": "Investigate independent wireless and wired modes, including trusted local network, optional access point, USB data/network paths and Bluetooth controls where supported. Explore a host or development board using phone capabilities via exposed interfaces; never assume a charging connector provides arbitrary video input or hardware takeover. Support mode switching where validated; no required lab or cloud service.",
+  "summary": "Investigate independent wireless and wired modes, including trusted local network, optional access point, USB data/network paths and Bluetooth controls where supported. Explore a host or development board using phone capabilities via exposed interfaces; never assume a charging connector provides arbitrary video input or hardware takeover. Support mode switching where validated; no required lab or cloud service. Treat a cable or network connection as discovery, not authorization. A reversible docking session authenticates the accessory, grants temporary selected capabilities, monitors connection health and revokes access on detach or failure. UNO Q-specific work is deferred; the Raspberry Pi is only an initial host candidate pending qualification.",
   "kind": "architecture",
   "origin": {
     "created_by": "joint",
@@ -27,7 +27,8 @@
     "Power and protocol incompatibility, security and platform restrictions"
   ],
   "related_ideas": [
-    "IDEA-000001"
+    "IDEA-000001",
+    "IDEA-000008"
   ],
   "evidence": [
     {

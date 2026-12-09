@@ -8,12 +8,14 @@
   "implementation_status": "not_planned",
   "idea_ids": [
     "IDEA-000005",
-    "IDEA-000006"
+    "IDEA-000006",
+    "IDEA-000008"
   ],
   "acceptance_criteria": [
     "For each candidate resource, identify platform API, permission, transport and limitations; distinguish unavailable from untested.",
     "For power-related functions require supported electrical modes and safety evidence.",
-    "For multiple clients or extended displays, establish separate session and compatibility acceptance evidence before claiming support."
+    "For multiple clients or extended displays, establish separate session and compatibility acceptance evidence before claiming support.",
+    "Each optional resource is independently authorized and revocable; sensitive resources remain denied by default. Power-sharing stays disabled pending electrical qualification; no hardware bypass. Multi-device sessions are isolated."
   ],
   "testing": {
     "status": "untested"

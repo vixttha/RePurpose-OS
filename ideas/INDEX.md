@@ -11,3 +11,4 @@
 | [IDEA-000005](records/IDEA-000005.json) | Reusable device resources beyond display and input | captured | not\_planned |
 | [IDEA-000006](records/IDEA-000006.json) | Multi-device coordination and extended displays | captured | not\_planned |
 | [IDEA-000007](records/IDEA-000007.json) | Safe device preparation and reversible operation | captured | planned |
+| [IDEA-000008](records/IDEA-000008.json) | Reversible Dock Mode | captured | planned |

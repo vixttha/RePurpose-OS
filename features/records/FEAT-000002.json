@@ -10,12 +10,14 @@
     "IDEA-000002",
     "IDEA-000003",
     "IDEA-000004",
-    "IDEA-000007"
+    "IDEA-000007",
+    "IDEA-000008"
   ],
   "acceptance_criteria": [
     "Demonstrate desktop rendering, scaling and orientation on a supported phone.",
     "Map touch gestures to pointer and clicks; verify supported scrolling and keyboard input.",
-    "Require authenticated local connection and verify disconnect/reconnect without publicly exposing the service."
+    "Require authenticated local connection and verify disconnect/reconnect without publicly exposing the service.",
+    "When used in Dock Mode, comply with FEAT-000007, FEAT-000008 and FEAT-000010; display/touch remain separate permitted capabilities and ordinary phone controls take priority."
   ],
   "testing": {
     "status": "untested"

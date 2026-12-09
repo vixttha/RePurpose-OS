@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000003",
   "title": "Universal capability discovery and compatibility",
-  "summary": "Understand old and new devices, beginning with Android and iOS, then other compatible devices. Identify OS, supported browser and APIs, display, inputs, connectivity, exposed resources and limits. Include USB-C, Micro-USB and Lightning families; old iOS and Android are compatibility investigations rather than guaranteed support. Use supported Apple inspection routes, not ADB for iOS.",
+  "summary": "Understand old and new devices, beginning with Android and iOS, then other compatible devices. Identify OS, supported browser and APIs, display, inputs, connectivity, exposed resources and limits. Include USB-C, Micro-USB and Lightning families; old iOS and Android are compatibility investigations rather than guaranteed support. Use supported Apple inspection routes, not ADB for iOS. For docking, discover host and accessory identity, USB data and power roles, supported OS permissions and unsupported combinations before any access. Android is the initial candidate; iOS remains separate compatibility research.",
   "kind": "research",
   "origin": {
     "created_by": "joint",
@@ -27,7 +27,8 @@
     "Unsupported APIs, OS and browser versions may prevent a mode; no universal compatibility guarantee"
   ],
   "related_ideas": [
-    "IDEA-000001"
+    "IDEA-000001",
+    "IDEA-000008"
   ],
   "evidence": [
     {

@@ -8,12 +8,14 @@
   "implementation_status": "planned",
   "idea_ids": [
     "IDEA-000002",
-    "IDEA-000004"
+    "IDEA-000004",
+    "IDEA-000008"
   ],
   "acceptance_criteria": [
     "Demonstrate movement, click and supported scrolling independently of screen streaming.",
     "Provide visible selection and exit for each supported mode.",
-    "Document input limitations and reconnect behavior."
+    "Document input limitations and reconnect behavior.",
+    "Mode switching must not elevate permissions or silently resume a revoked capability; comply with Dock Mode lifecycle, permission and recovery features."
   ],
   "testing": {
     "status": "untested"

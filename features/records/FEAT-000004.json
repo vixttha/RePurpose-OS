@@ -8,12 +8,14 @@
   "implementation_status": "planned",
   "idea_ids": [
     "IDEA-000007",
-    "IDEA-000003"
+    "IDEA-000003",
+    "IDEA-000008"
   ],
   "acceptance_criteria": [
     "Record readiness and compatibility before any change.",
     "For optional destructive cleaning, require separate owner authorization and backup/account checks; use supported vendor methods.",
-    "Verify client exit, normal device operation and reconnect; never bypass security protections."
+    "Verify client exit, normal device operation and reconnect; never bypass security protections.",
+    "Dock Mode requires no destructive preparation; a normal phone retains its native OS and ordinary functionality. Dedicated-device preparation remains optional and separately authorized."
   ],
   "testing": {
     "status": "untested"

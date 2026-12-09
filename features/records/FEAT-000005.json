@@ -8,12 +8,14 @@
   "implementation_status": "planned",
   "idea_ids": [
     "IDEA-000004",
-    "IDEA-000007"
+    "IDEA-000007",
+    "IDEA-000008"
   ],
   "acceptance_criteria": [
     "Demonstrate a local authenticated connection with explicit disconnect and no public remote-desktop exposure.",
     "Reject unauthorized client access and avoid logging personal session content.",
-    "For each additional transport, verify device support and safe power/data behavior before claiming it works."
+    "For each additional transport, verify device support and safe power/data behavior before claiming it works.",
+    "Dock sessions require authenticated accessories, protected communication, expiring session credentials and fail-closed disconnect handling; see FEAT-000007 and FEAT-000010."
   ],
   "testing": {
     "status": "untested"

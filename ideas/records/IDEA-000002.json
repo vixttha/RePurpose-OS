@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000002",
   "title": "Sam-to-Pi historical foundation and first modes",
-  "summary": "Sam-to-Pi is the earlier identity of RePurpose OS, not a separate product or dependency. Preserve its original four-phase plan and switchable screen and touchpad modes. First target is a supported Samsung connected to a Pi; initial browser-based local network/noVNC route is a candidate, not a commitment. Preserve separate extended display research and multi-phone mode without asserting delivery.",
+  "summary": "Sam-to-Pi is the earlier identity of RePurpose OS, not a separate product or dependency. Preserve its original four-phase plan and switchable screen and touchpad modes. First target is a supported Samsung connected to a Pi; initial browser-based local network/noVNC route is a candidate, not a commitment. Preserve separate extended display research and multi-phone mode without asserting delivery. Reversible Dock Mode extends the original screen and touchpad modes to ordinary phones without requiring permanent preparation; the historical Sam-to-Pi plan is retained.",
   "kind": "architecture",
   "origin": {
     "created_by": "joint",
@@ -28,7 +28,8 @@
     "Mirroring is not extended display; legacy browsers and host display stacks may be incompatible"
   ],
   "related_ideas": [
-    "IDEA-000001"
+    "IDEA-000001",
+    "IDEA-000008"
   ],
   "evidence": [
     {

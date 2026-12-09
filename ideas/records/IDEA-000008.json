@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000008",
+  "title": "Reversible Dock Mode",
+  "summary": "Owner-approved architectural direction: an everyday phone retains its native OS, applications, accounts and ordinary functionality. Connecting a compatible host initiates discovery and explicit authorization of selected capabilities, not unrestricted takeover. Disconnect, emergency exit or fault terminates access and restores ordinary operation. Reversible, permission-based, fail-safe and modular by design. Start with a minimal display/touch session; sensitive resources and power sharing require separate qualification. UNO Q implementation and experiments are deferred; the Raspberry Pi is an initial host candidate only, subject to compatibility and electrical verification.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner approval in RePurpose OS Reversible Dock Mode safety discussion and cross-project Provenistem audit, December 9, 2026; subsequent owner direction defers Arduino UNO Q work."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "high",
+  "complexity": "unknown",
+  "categories": [
+    "device-intelligence",
+    "device-repurposing",
+    "device-coordination",
+    "dock-mode",
+    "safety"
+  ],
+  "benefits": [
+    "Use an everyday phone temporarily without destructive conversion.",
+    "Retain user control and independent capability authorization.",
+    "Fail closed when a session ends or fails."
+  ],
+  "risks": [
+    "Device permissions, background execution and accessory support vary.",
+    "Electrical compatibility must be verified before physical connection; power sharing disabled by default.",
+    "Authentication, revocation and fault recovery remain unimplemented and untested."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000007"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Historical screen, touchpad and transport proposals are retained; not proof of Dock Mode implementation.",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "docs/ARCHITECTURE.md"
+    }
+  ]
+}

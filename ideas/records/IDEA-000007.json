@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000007",
   "title": "Safe device preparation and reversible operation",
-  "summary": "Preserve the original sequence: read-only inspection, owner-approved cleaning if needed, dedicated client preparation, then verified connection. Keep native device OS; allow recovery to ordinary use. Require owner-approved destructive steps, backups and legitimate account access; never bypass passcodes, FRP or Activation Lock. Sanitize evidence and avoid exposing remote services.",
+  "summary": "Preserve the original sequence: read-only inspection, owner-approved cleaning if needed, dedicated client preparation, then verified connection. Keep native device OS; allow recovery to ordinary use. Require owner-approved destructive steps, backups and legitimate account access; never bypass passcodes, FRP or Activation Lock. Sanitize evidence and avoid exposing remote services. Normal-phone docking is non-destructive by default: no factory reset, root, jailbreak or OS replacement. Retain optional dedicated-device preparation as a separate historical workflow. Restore normal phone operation on unplug, emergency exit or fault; preserve normal phone controls and prioritize calls.",
   "kind": "process",
   "origin": {
     "created_by": "joint",
@@ -28,7 +28,8 @@
     "Account locks, destructive reset, insecure services and private data disclosure"
   ],
   "related_ideas": [
-    "IDEA-000001"
+    "IDEA-000001",
+    "IDEA-000008"
   ],
   "evidence": [
     {

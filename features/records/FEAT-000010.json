@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000010",
+  "title": "Fail-Safe Session Recovery",
+  "summary": "Authenticate the host; monitor connection health and terminate resource access on faults. Release session credentials and resources on both ends, reject stale or replayed credentials, and require fresh sensitive permission on reconnect.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000004",
+    "IDEA-000006",
+    "IDEA-000007",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "AC14 — Sessions use authenticated, expiring credentials and protected communication; reject stale or replayed credentials.",
+    "AC16 — Host power loss terminates resource access.",
+    "AC17 — Application crashes trigger safe cleanup.",
+    "AC18 — Communication loss cannot leave indefinite access; establish and test a bounded fail-closed timeout before implementation acceptance.",
+    "AC19 — Reconnection cannot silently restore sensitive access."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}
