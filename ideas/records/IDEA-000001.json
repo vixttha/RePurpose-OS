@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000001",
+  "title": "Universal Modular Device Repurposing and Coordination Platform",
+  "summary": "Create a universal modular platform that discovers and understands existing devices, enables their supported hardware and software capabilities to serve new purposes, and coordinates compatible devices and their resources individually or collectively.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner and assistant project consolidation discussion, 2026-12-09; master idea captured without asserting implementation or separate approval of exact record wording."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "product-foundation"
+  ],
+  "benefits": [
+    "Preserves a durable independent project identity and scope.",
+    "Supports practical development without mandatory dependencies on another project."
+  ],
+  "risks": [
+    "Device interfaces, permissions and hardware vary; support must be validated per device.",
+    "Power sharing requires verified electrical compatibility; no direct battery wiring.",
+    "Do not publish personal data or private laboratory configuration."
+  ],
+  "related_ideas": [],
+  "evidence": [
+    {
+      "relation": "derived_from",
+      "claim": "Original smartphone display and input terminal scope, retained as a first milestone under expanded product vision.",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "README.md"
+    },
+    {
+      "relation": "context",
+      "claim": "Original four-phase Samsung proof-of-concept plan; preserve safety and recovery requirements.",
+      "repository": "vixttha/RePurpose-OS",
+      "commit": "4b27283abf355f1b46f9186d003d86fe458934ae",
+      "path": "docs/FOUR-PHASE-PLAN.md"
+    }
+  ]
+}
